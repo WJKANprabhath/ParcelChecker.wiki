@@ -17,10 +17,7 @@ While preparing the DXF for this task, the following step is the one and only ex
 - Origin of every lot numbers in the “LOTNO” layer must be within its own perimeter 
   (By scaling the lot numbers can make smaller). 
 - Each and every single lot, should only contain one lot number in LOTNO layer but the duplication of the same lot number is allowed. 
-![Example for how to place lot number in "LOTNO" layer](https://drive.google.com/file/d/1JHHJoRYVr4b5SOV2htvdjrBaz5u_MAiQ/view?usp=sharing)
-![](https://www.google.lk/imgres?imgurl=https%3A%2F%2Fwww.alevelapi.com%2Fwp-content%2Fuploads%2F2019%2F02%2F2018-AL-ICT-MARKING-SCHEME-SINHALA-ENGLISH-MEDIUM-AlevelApi.-com-JPG.jpg&imgrefurl=https%3A%2F%2Fwww.alevelapi.com%2Fict-marking-schemes%2F2018-al-ict-marking-scheme-sinhala-medium%2F&docid=fg04TToLF6dq7M&tbnid=YTxJuO2xYIqkvM%3A&vet=10ahUKEwjg5PfnxeTkAhXB7XMBHcsnDnAQMwhqKA4wDg..i&w=6400&h=3600&safe=active&bih=511&biw=1284&q=sinhala%20to%20english&ved=0ahUKEwjg5PfnxeTkAhXB7XMBHcsnDnAQMwhqKA4wDg&iact=mrc&uact=8)
-
-
+![](https://drive.google.com/file/d/1JHHJoRYVr4b5SOV2htvdjrBaz5u_MAiQ/view?usp=sharing)
 
 
 
