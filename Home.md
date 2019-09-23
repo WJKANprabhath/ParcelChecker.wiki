@@ -4,6 +4,6 @@ This plugin is only prepared for the over 2500 of Government & Licensed surveyor
 ## [How prepare the DXF file to use in ParcelChecker](https://github.com/WJKANprabhath/ParcelChecker/wiki/How-prepare-the-DXF-file-to-use-in-ParcelChecker)
 ## [Procedure to run the ParcelChecker](https://drive.google.com/open?id=1yV_LRcbhGWzUeR9wvpucppQW_zr3ev56)
 
-### [Sample data]()
+### [Sample data](https://drive.google.com/open?id=1kJe0Fo8mZ2qPeNMZeeiL4Sw8WGODJ3Yk)
 
 
