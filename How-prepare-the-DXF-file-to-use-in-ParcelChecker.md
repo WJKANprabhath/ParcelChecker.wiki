@@ -12,7 +12,7 @@ While preparing the DXF for this task, the following step is the one and only ex
 - Create a new layer named “LOTNO”. Copy all the lot numbers in “TEXT-lOT" layer to “LOTNO” layer.
 - Move the lot numbers in the "LOTNO" layer into the inside of the relevant lot that is display using arrows. 
 - Origin of every lot numbers in the “LOTNO” layer must be within its own perimeter 
-  (By scaling the lot numbers can make smaller). 
+  (By scaling the lot numbers can make smaller).[See image](https://drive.google.com/file/d/1JHHJoRYVr4b5SOV2htvdjrBaz5u_MAiQ/view?usp=sharing) 
 - Each and every single lot, should only contain one lot number in LOTNO layer but the duplication of the same lot number is allowed. 
 ![](https://drive.google.com/file/d/1JHHJoRYVr4b5SOV2htvdjrBaz5u_MAiQ/view?usp=sharing)
 
